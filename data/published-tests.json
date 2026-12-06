@@ -1,0 +1,767 @@
+{
+  "hs-accounting": {
+    "source": "https://fblc.ca/accounting-1",
+    "tests": [
+      {
+        "kind": "S",
+        "title": "Accounting Test 1",
+        "url": "https://docs.google.com/document/d/1tAQFFQbdn0SWpOonQg3SIplMcpsLxvgm0wWLXODMeOY/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Accounting Test 2",
+        "url": "https://docs.google.com/document/d/1DS_HA2a_CCq6qweK-WbzgKmmL9ErOeueX_pa5bwpOEc/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Accounting Test 3",
+        "url": "https://docs.google.com/document/d/1fGKRYmy_2hTTFm_E6HnJO-ZqhEmREVilixE10CtS2RU/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Accounting Test 4",
+        "url": "https://docs.google.com/document/d/1A8Yvi55OsAin4dG0pie3ur4_uSe0jRG_0QCtLeuz4G8/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Accounting Test 5",
+        "url": "https://docs.google.com/document/d/1DzZ9Wp5OkmE_MO_bYs9dwI2UaJl7yKt82gt-iZi35bI/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Accounting Test 6",
+        "url": "https://docs.google.com/document/d/1ZDBHda7qNmGFUmQ1OOi48D4RTvp-XjJg/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Accounting Test 1",
+        "url": "https://docs.google.com/document/d/1YsBM826He9VNqEVldbtZwhSVMsCFiCyqmPR2H02EsZk/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Accounting Test 2",
+        "url": "https://docs.google.com/document/d/16m-vW0r0d5gwk2-HhKNQdI6XMy5HdxlddHfGS9s37Lk/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Accounting Test 3",
+        "url": "https://docs.google.com/document/d/1BXqsaXAo7Aft9IN0mQ4059Lie2h8f9LT-DXlWwTaQz8/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Accounting Test 4",
+        "url": "https://docs.google.com/document/d/17A9r2l3dvFzzgkfXfCj2fPXF7POLIsR8SvTlYMh15Dg/edit"
+      }
+    ]
+  },
+  "hs-business-law": {
+    "source": "https://fblc.ca/business-law",
+    "tests": [
+      {
+        "kind": "S",
+        "title": "Business Law Test 1",
+        "url": "https://docs.google.com/document/d/1-Z14T1fBBlqbNO1fMD2z3hmn4w9rpJC11GAKgJVGliw/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Business Law Test 2",
+        "url": "https://docs.google.com/document/d/1IE0cDCaMKaNTg-IV5eFqSKSNjcZVpbyxkZyKitSmVbs/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Business Law Test 3",
+        "url": "https://docs.google.com/document/d/1EVP0_DXLs6UUg6g9vp0PTSAuqmhbZ0SFmqsAjPCqcMo/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Business Law Test 4",
+        "url": "https://docs.google.com/document/d/1EGGY-9TgsWNe971xYGfcssynCykItMtABmr6Kp6KhaI/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Business Law Test 5",
+        "url": "https://docs.google.com/document/d/1qLPxE7tViK0GRSCo2Ym132wghPNWZyh-4Kdlpa76uGQ/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Business Law Test 6",
+        "url": "https://docs.google.com/document/d/1J_2ejoaoWZyGGKr8j-uJyvmweDlXAVxTjD3jwdsh6xI/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Business Law Test 1",
+        "url": "https://docs.google.com/document/d/1tR1FL8LTY1QV5hJaGFLcfSW9eEJD1FEIBYcYvMzrnks/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Business Law Test 2",
+        "url": "https://docs.google.com/document/d/18d1Gme434Vsho6BcOE2BcXhWoMDJbT_ot-fIbXjobvs/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Business Law Test 3",
+        "url": "https://drive.google.com/file/d/14P2-3Jrt49PIeCzu1CU7f-K1dtz7VxIVTMAyt-U63IM/view"
+      },
+      {
+        "kind": "T",
+        "title": "Business Law Test",
+        "url": "https://docs.google.com/document/d/12iBaGAWYLyXWUv0Dxg_kaOs2VmnCpYbdVUs9x-RX9xs/edit"
+      }
+    ]
+  },
+  "hs-economics": {
+    "source": "https://fblc.ca/economics",
+    "tests": [
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 1",
+        "url": "https://docs.google.com/document/d/1iC_eVQfqnVEfNrKgs0PKA0L71xixYMQx-VhS5fxUT2k/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 2",
+        "url": "https://docs.google.com/document/d/1bqSSTXwwoaA-nXIo7HFR6prlXJCgh_oHQ94CDHwHOmM/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 3",
+        "url": "https://docs.google.com/document/d/1L8_MeCF-_KhJ6jUjvOWKVGK4dmYhoBqD-3ZNOXpHYwI/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 4",
+        "url": "https://docs.google.com/document/d/13dGJpZLYy9arA-ctWgzn_m_GIaJXw_OKiYp8aIiTqL4/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 5",
+        "url": "https://docs.google.com/document/d/17Aoi7glxmU31ZgeuiWhGkwD402lP1CvSeB5HW7PmVGc/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 6",
+        "url": "https://docs.google.com/document/d/1ugBGfpC4Pu3H_7_pOcbmtTGrsMMaxclQD5LLSXLPgbU/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Partial Question Set",
+        "url": "https://drive.google.com/file/d/1QzBtskWc2UQh0Fr40iOq6V9x2uNltrHI/view"
+      },
+      {
+        "kind": "T",
+        "title": "Economics Test 1",
+        "url": "https://docs.google.com/document/d/1Scspyt2l3L0c6g79Wf0J98OfRCi5P7gcgHCwPLlRGng/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Economics Test 2",
+        "url": "https://docs.google.com/document/d/1x6VSk7p9uyM1AgpTcNV4PHDyhVmA4P0dExy8PvC82xI/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Economics Test 3",
+        "url": "https://docs.google.com/document/d/1_unbYRP-ACXV-g6bYI_VRvVArGAGKWi3-Angw-hiv3U/edit"
+      }
+    ]
+  },
+  "hs-data-science-ai": {
+    "source": "https://fblc.ca/data-science-ai",
+    "tests": [
+      {
+        "kind": "T",
+        "title": "Data Science & AI Test 1 (A, B)",
+        "url": "https://docs.google.com/document/d/1Lp8dT_jpFqZ_BpFvq40b4QMrLjzC8kAwMHZ6RO3Rw8Y/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Data Science & AI Test 2 (C, D)",
+        "url": "https://docs.google.com/document/d/1nzh97KWpCkEzz6S-XPYClzU6nLWOJS5URHFeAdUF2AI/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Data Science & AI Test 3 (E, F)",
+        "url": "https://docs.google.com/document/d/1NqegChCFyQ8C80E-QeZXkySfTwdkXFA9Mjdb3wcZYFg/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Data Science & AI Test 4 (G, H)",
+        "url": "https://docs.google.com/document/d/1ofaFwbU-8uJZ3j7-gI3NhQOz3FLDQNwyK36Po3C-fs4/edit"
+      }
+    ]
+  },
+  "hs-healthcare-administration": {
+    "source": "https://fblc.ca/healthcare-administration",
+    "tests": [
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 1",
+        "url": "https://docs.google.com/document/d/13E_HOmI11P3pXzdw0LSzco78Yktt2QQ_XpfR3SSijtc/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 2",
+        "url": "https://docs.google.com/document/d/1o6Fs10_jTeJIEL4pZJMBjmlVq0boOnIYdTssfnNQyQ8/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 3",
+        "url": "https://docs.google.com/document/d/1VVCjvZ6xhOZ_r24EMF9NJghVM69JaHIEDN-nvw6m7dU/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 4",
+        "url": "https://drive.google.com/file/d/1SDNBSYOr1phsbMWSDMcIDUJqXlER0RQA/view"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 5",
+        "url": "https://docs.google.com/document/d/1ZKZQjnTcwnIYNOQtuGueF20vNXcVPHM6vuyNKVOeZeE/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 6",
+        "url": "https://docs.google.com/document/d/1BIzzlhhb4O1gEJzgCA2rbQJtD81Nx6KbCqt_Z4UgWRs/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Healthcare Administration Test 1",
+        "url": "https://docs.google.com/document/d/1e8HNppWAqSQiYDlPqGZSqhZHC05tZ4ssVyBAu-eImnQ/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Healthcare Administration Test 2",
+        "url": "https://docs.google.com/document/d/1LwT6A8dRci-6Xe23bfiySGtDD8_BspGtSzB5I1nrz5I/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Healthcare Administration Test 3",
+        "url": "https://docs.google.com/document/d/1-zs47YbXy7parpspAUfx5uoSlFTBSKteJCH8FXgiHoQ/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Healthcare Administration Test 4",
+        "url": "https://docs.google.com/document/d/1cGuQ-_L2cmcrss3P-H22psSpo-15emv48z5uoJPURYU/edit"
+      },
+      {
+        "kind": "Q",
+        "title": "Question Set 1",
+        "url": "https://drive.google.com/file/d/1HR9gGdsNKbV9OdKSmWU7-cKNGuKpVQF3/view"
+      },
+      {
+        "kind": "Q",
+        "title": "Question Set 2",
+        "url": "https://drive.google.com/file/d/1UGCFe_VRFVcekeSWGZl2Qt21lAkWdjll/view"
+      },
+      {
+        "kind": "Q",
+        "title": "Question Set 3",
+        "url": "https://docs.google.com/document/d/1RECYB_bo7BdHB7smorQ9TEClP9QEfo6OiUCc0Z5gQu4/edit"
+      }
+    ]
+  },
+  "hs-introduction-to-business-concepts": {
+    "source": "https://fblc.ca/introduction-to-business",
+    "tests": [
+      {
+        "kind": "T",
+        "title": "Introduction to Business Test 1 (A, B)",
+        "url": "https://docs.google.com/document/d/1yEWJVdGqlz-VOwSZsTuNEs3icvWep_RezVczV6jO2f8/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Introduction to Business Test 2 (C, D)",
+        "url": "https://docs.google.com/document/d/1S70Q_OSJTvLTNEsw5lSRFumCLng1wxgYQ9Eqha4_IqA/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Introduction to Business Test 3 (E, F)",
+        "url": "https://docs.google.com/document/d/1X7Tde6l5juXqcVI0IRl49bQmGkCkshdJHpj4X_RKMDk/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Introduction to Business Test 4 (G, H, I)",
+        "url": "https://docs.google.com/document/d/1bXWvttLIyIuRQqummDJg2-SCNcaI30cIa7bXNoVqoFc/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 1",
+        "url": "https://docs.google.com/document/d/1U748l9XmvwUJC4__oCK908U32ulHC0V25KMF4oUvImM/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 2",
+        "url": "https://docs.google.com/document/d/162bdCZdMtmtVtGs2DqrJHhUrDL2FCxwNMtTyCIH6W54/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 3",
+        "url": "https://docs.google.com/document/d/1yWsBJw5SsQnHH2xb-7E2fu6kcuEmWdG8zvTlLjvoa6s/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 4",
+        "url": "https://docs.google.com/document/d/1_r0grzCmVtcvuLNXOP0kJh70SLx3I6EJdi9WqtpYQ30/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 5",
+        "url": "https://docs.google.com/document/d/1LRTibo2clpgyM8Jgx-_ESB18TFlH-ZL7S8zXYaRT6h0/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 6",
+        "url": "https://docs.google.com/document/d/16OtZZt42TeuDi7zQE9HFGNrHW4xaEeiDuYTlR5vYcfY/edit"
+      }
+    ]
+  },
+  "hs-organizational-leadership": {
+    "source": "https://fblc.ca/organizational-leadership",
+    "tests": [
+      {
+        "kind": "T",
+        "title": "Organizational Leadership Test 1 (A, B)",
+        "url": "https://docs.google.com/document/d/1nZ-NWRkrXQfZoyrPOqamC0hP4LPZg43I_1iDE0LcbFs/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Organizational Leadership Test 2 (C)",
+        "url": "https://docs.google.com/document/d/1Q0fvWCsWy-43tA4LDVu1fR4bsg6_LmuX6qdsU6TKjHg/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Organizational Leadership Test 3 (D)",
+        "url": "https://docs.google.com/document/d/1UPajM7E7cPyo1L5qj_2JoBeQOK7zxVjJxrPm3uqGeBI/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Organizational Leadership Test 4 (E, F)",
+        "url": "https://docs.google.com/document/d/1nTLOYZ9cXJeEcb_24LY9-fJI6MpRLw0Kfr1Xh9Knaz0/edit"
+      }
+    ]
+  },
+  "hs-personal-finance": {
+    "source": "https://fblc.ca/personal-finance",
+    "tests": [
+      {
+        "kind": "S",
+        "title": "Sample Test 1",
+        "url": "https://docs.google.com/document/d/1Ht_hUUs5GZQMuUa-r8gnlfzFdW85HYYBhsLCn5JsQJQ/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Test 2",
+        "url": "https://docs.google.com/document/d/1DxqF0LpsGQ-WHxkPZr_VGo0Jwkr9uFPeS-c6oALxfTU/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Test 3",
+        "url": "https://docs.google.com/document/d/1itmqrbzrb82wR9LX0mZLscitOnFknzarHe6khBo4gsE/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Test 4",
+        "url": "https://docs.google.com/document/d/17DJMPVZ4XMNC5j8qGxxIsEtW9bhgzk8u5QxAnjWO_5Q/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Test 5",
+        "url": "https://docs.google.com/document/d/1pSGkVy1wmkHXN8Tl00q8h_1nQLeHZWKQDjGHR0r3IF4/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Test 6",
+        "url": "https://docs.google.com/document/d/1n--bdB2YzrpazPG55xBWurhZeSmmqdk-YwXZff0Pnns/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Partial Question Set",
+        "url": "https://docs.google.com/document/d/1bngUqJQE682c0hi3rqvBJVt3nVXwPfDP3Xxr75kFvh0/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Personal Finance Test 1",
+        "url": "https://docs.google.com/document/d/1ELa6ks04CExVJau6EYWZ7YyZT5LWCFgQolxpsDTDwww/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Personal Finance Test 2",
+        "url": "https://docs.google.com/document/d/1nJR_AnndQ-aL52Gldu51f4iroP76MpYDafgzYVDHhq8/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Personal Finance Test 3",
+        "url": "https://docs.google.com/document/d/10rBPFZvvtwF18d4hr_cbTkmfQBnVKf8S3fB3pfTgKWg/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Personal Finance Test 4",
+        "url": "https://docs.google.com/document/d/1J8faimt_DXLzAamGQdjU93ASWUS02-PSwlKrC-qYfiw/edit"
+      }
+    ]
+  },
+  "hs-securities-investments": {
+    "source": "https://fblc.ca/securities-and-investment",
+    "tests": [
+      {
+        "kind": "T",
+        "title": "Securities & Investments Test 1",
+        "url": "https://docs.google.com/document/d/1rYMNTykNjT2QXf-UVvoPWQAKehOcBaPBMPFp2FP_2Iw/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Securities & Investments Test 2",
+        "url": "https://docs.google.com/document/d/1f72h9aM6zQPbKbehrht6rPVW5uSX58GFSvyRI8XhiF0/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Securities & Investments Test 3",
+        "url": "https://docs.google.com/document/d/1EBdNygGMQ4hqheKCRdJ5cheUQinhvE9kezh-a6VVmZw/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Securities & Investments Test 4 (H, I)",
+        "url": "https://docs.google.com/document/d/1X6uXVYiOfUcyZZ6vUSXbKbartEauMo74zohLvzOQMxI/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 1",
+        "url": "https://docs.google.com/document/d/1LAFonZXkI0bs5Yz-lGltjoM35DhpS_wCFDk65Z7vyG0/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 2",
+        "url": "https://docs.google.com/document/d/1feH8-vHo3S2bT7m8dP1Vp_6UEdWkdaiwWIzDwoVrnFc/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 3",
+        "url": "https://docs.google.com/document/d/1OOzOP4LI7jnERVsh6iLCogkSL1rPZNDzIL2a8ppT7nA/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 4",
+        "url": "https://docs.google.com/document/d/1hp6nkTWLL-jqQ5rnv7awmheuSma519iVxOhx68d4vIY/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 5",
+        "url": "https://docs.google.com/document/d/16ODm2fsLzBSsDh0Rthcm7KB9pDaIvpvwWONRtT-TRgw/edit"
+      },
+      {
+        "kind": "P",
+        "title": "Past Question Set",
+        "url": "https://docs.google.com/document/d/15mCHZqCEHa1ovHhIEztr-Xqkj46SN6wsKXq_jm7IUM0/edit"
+      }
+    ]
+  },
+  "hs-business-management": {
+    "source": "https://fblc.ca/business-management",
+    "tests": [
+      {
+        "kind": "T",
+        "title": "Business Management Test 1 (A, B)",
+        "url": "https://docs.google.com/document/d/1JXoLobzEyQ5x9jhewMcxK71auNevbrKVI1ZBogmnLs4/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Business Management Test 2 (D, E, K)",
+        "url": "https://docs.google.com/document/d/1GygbjxFSNboyu9SpH5Om5Anxd257rmn1BAdtfjxv_oM/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Business Management Test 3 (G, H, I)",
+        "url": "https://docs.google.com/document/d/1Z8Q_Fdg-IoxTH5CTGHesufp-ez74i9AA4gZMJjy3qYg/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Business Management Test 4 (C, F, J)",
+        "url": "https://docs.google.com/document/d/1OsQSFVAdFpWzJwaZQ268x-NF4frVhRYLClp1JlFLK38/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 1",
+        "url": "https://docs.google.com/document/d/1MuKaZ6BN_hx1lqkWCn0KuekA7uGsacN6yzZbtSRpgNU/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 2",
+        "url": "https://docs.google.com/document/d/1YL8xNA9oGNB0WKq75OrTRcQoYZKEl_IiT7OiQlNkMRk/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 3",
+        "url": "https://docs.google.com/document/d/1__gaaRgYjq4iyiXFTI3DlsAIVhFvmGJ-kb7eNpEFmSI/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 4",
+        "url": "https://docs.google.com/document/d/1TuHcE7BZOKHDm6-pmf8eWXnHmHPX4m99dgCeC29vd68/edit"
+      }
+    ]
+  },
+  "hs-entrepreneurship": {
+    "source": "https://fblc.ca/entrepreneurship",
+    "tests": [
+      {
+        "kind": "T",
+        "title": "Entrepreneurship Test 1 (A, B, C)",
+        "url": "https://docs.google.com/document/d/1inpHex7M-LKpptRPLCGyPsBfmuSgT640407uKndzLAc/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Entrepreneurship Test 2 (D, E, F)",
+        "url": "https://docs.google.com/document/d/1X6Zk-HmQPy0fxRYI4vxtBj-3yraulbjqBRkhgL-6NQw/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Entrepreneurship Test 3 (G, H, I)",
+        "url": "https://docs.google.com/document/d/1IOYtwq7e18xv2rdFQfS7rt0GOj68W-c3B74UU91NxSU/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Entrepreneurship Test 4 (A, B, D)",
+        "url": "https://docs.google.com/document/d/17ZJiLSIPDvEo3dg8NyK7TOY_ilSUJ06WHBWlJkSUFIk/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Entrepreneurship Test 1",
+        "url": "https://docs.google.com/document/d/1FSw6VFPL9TEhSuKnR1Y_YzWA2i5dGe3s/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Entrepreneurship Test 2",
+        "url": "https://docs.google.com/document/d/1eutWN4yJr3YFxtOGb_AsjQM4qJ7GGtg3/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Entrepreneurship Test 3",
+        "url": "https://docs.google.com/document/d/1Flyz26O1N4Pyyt4HbZ1LjZu4ZE5yg6bP/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Entrepreneurship Test 4",
+        "url": "https://docs.google.com/document/d/1viGk-5cZg45jMHPRi1LTmPEopGXAUMGp/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Entrepreneurship Test 5",
+        "url": "https://docs.google.com/document/d/1MXVB8MVCE3ChVFpicCPK7LLnPH2iHP-G/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Entrepreneurship Test 6",
+        "url": "https://docs.google.com/document/d/1kOWWObR_SfrUWJIfOiUlBtt0KTN87iwB/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Entrepreneurship Test 7",
+        "url": "https://docs.google.com/document/d/1FFxXf6oMHeZ5uED3WHakskX_mAS7Ip-B/edit"
+      }
+    ]
+  },
+  "hs-hospitality-event-management": {
+    "source": "https://fblc.ca/hospitality-and-event-management",
+    "tests": [
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 1",
+        "url": "https://docs.google.com/document/d/1jg8fv9sUP56nQcJLWsXhUZtuQIgNSk_4U8ILHNKhW0Y/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 2",
+        "url": "https://docs.google.com/document/d/1HhRpfFdpOrpAWGf8jeWnVtJF9YXsvxLAiT5YvFWIXtk/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 3",
+        "url": "https://docs.google.com/document/d/1d-razTwE_TN_BCPTofFEtiUdRWdLYMoT8DjZkEA8k78/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 4",
+        "url": "https://docs.google.com/document/d/1FMpsqisMd8EswL2PO-8dFMEfRj0fiAjg7uke-hF_U5Y/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Hospitality and Event Management Test 1",
+        "url": "https://docs.google.com/document/d/17ZJsZSdSI1caPOM8jomuCszn8DoUgo9pUvOWgEG92zA/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Hospitality and Event Management Test 2",
+        "url": "https://docs.google.com/document/d/11ZJ1oetOWkyUYwh2SkhU6nCWFWAG-oibVUmez2D2sII/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Hospitality and Event Management Test 3",
+        "url": "https://docs.google.com/document/d/1pDy8lHWdtY2W-alvrSVVCuwGF1QfUAsNDA3v8ZOL8O4/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Hospitality and Event Management Test 4",
+        "url": "https://docs.google.com/document/d/17mno9njCqaZrQU5NqpQykpVWWC-PzhCGexsv7OWRnDg/edit"
+      }
+    ]
+  },
+  "hs-international-business": {
+    "source": "https://fblc.ca/international-business",
+    "tests": [
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 1",
+        "url": "https://docs.google.com/document/d/1RCh7eJjbQwJxA6TIJXJcWZMRtXDFGj45L3XNZLFxDp4/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 2",
+        "url": "https://docs.google.com/document/d/1oeLw-L-kUsYW8MFWVN0e5xieKKjOCogJ1pbGuhC6g7Q/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 3",
+        "url": "https://docs.google.com/document/d/1ThcCFddfqRbE9dbIFwPpX6-9kpLQ5FdkO7UoQ6kDNXE/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 4",
+        "url": "https://docs.google.com/document/d/1NK_BWfz9RcwKVGX5EBlBGA79KE5LebngGs0s_j3FD7U/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 5",
+        "url": "https://docs.google.com/document/d/12SmRnNHHEQ9ySTA0yG3rqise10wR-KY3IY5V1BhtUe4/edit"
+      },
+      {
+        "kind": "T",
+        "title": "International Business Test 1 (A, B, C)",
+        "url": "https://docs.google.com/document/d/1nNyWTmDpEGlHQZJih38rT2z6pyJEi6KSSNKWXSC5Sck/edit"
+      },
+      {
+        "kind": "T",
+        "title": "International Business Test 2 (D, E, F)",
+        "url": "https://docs.google.com/document/d/16d0yHzZsn8tIdTxQJhzGRkUVWGDfqWSmJC5uLus06Y8/edit"
+      },
+      {
+        "kind": "T",
+        "title": "International Business Test 3 (G, H, I)",
+        "url": "https://docs.google.com/document/d/1GUU7wSoZvAh3J91nQwx3ZNRMaDpW5SRGp3hvdTrWtIM/edit"
+      },
+      {
+        "kind": "T",
+        "title": "International Business Test 4 (J, K, L, M)",
+        "url": "https://docs.google.com/document/d/11llv1_WFlcwiIojlA9H_kRCBD1l5eok0ifrTB0JRVT8/edit"
+      }
+    ]
+  },
+  "hs-marketing": {
+    "source": "https://fblc.ca/marketing",
+    "tests": [
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 1",
+        "url": "https://docs.google.com/document/d/1Xwy1iP_6oAzMCwZgWPEYe3NeIOSea3Zz-E4r1KvWeGY/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 2",
+        "url": "https://docs.google.com/document/d/1--sdah1buG4PSJNOo0_-XQduFPO9VOszewOmnfY58wE/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 3",
+        "url": "https://docs.google.com/document/d/10-E6kkkgPQdJdIsGei_59E-e5dD5VdMqvMf2hX22ADg/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 4",
+        "url": "https://docs.google.com/document/d/11zO8cLH8mpV0wUiOBZX9CgOkU2H9tfeV/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 5",
+        "url": "https://docs.google.com/document/d/1v4u4FYK2n2ywm4DPNm5qR5MG2sNmbhnUiUAhzX2brbo/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Partial Question Set 1",
+        "url": "https://docs.google.com/document/d/1NkP3L7gcF9T7f7EhfglhvDshL0Uo44rRcW_ZwlO3VmE/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Marketing Test 1 (A, B)",
+        "url": "https://docs.google.com/document/d/1PPgDtRCkBNjJrB4j04xRc7ja7pCs4wFIwktj0fqvzXA/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Marketing Test 2 (C, D)",
+        "url": "https://docs.google.com/document/d/1dWxoC-ZI39ihZKCVmaiZTuV7T4UW7_pIeiM3JKDHbBE/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Marketing Test 3 (E, F)",
+        "url": "https://docs.google.com/document/d/1VQMhIOtNlPWHKoaUiHxuJYzhk4ymuWZSi5hRbr3u7tU/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Marketing Test 4 (G, H)",
+        "url": "https://docs.google.com/document/d/1tQcXvxympSmJzYT3Pnpd5yxo5zlqBl99c2cPUJVLMI0/edit"
+      }
+    ]
+  },
+  "hs-sports-entertainment-management": {
+    "source": "https://fblc.ca/sem",
+    "tests": [
+      {
+        "kind": "T",
+        "title": "Sports & Entertainment Management Test 1",
+        "url": "https://docs.google.com/document/d/1-w_eiLdHgpAsDw0UuNsyfuGEo5wxUNDMUqYEuA_-ruM/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Sports & Entertainment Management Test 2 (C, D)",
+        "url": "https://docs.google.com/document/d/1zsx-irYF2ZGiutfkJ0YBa6XudfgLKxEE-J9ZkzJ4yaE/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Sports & Entertainment Management Test 3",
+        "url": "https://docs.google.com/document/d/1RBBnGRpU4nJa26slYsWd6Z-Qk_X4GsTN2HpSf2ZXids/edit"
+      },
+      {
+        "kind": "T",
+        "title": "Sports & Entertainment Management Test 4",
+        "url": "https://docs.google.com/document/d/1HkXvNeXqtFB4ZoTM_anZqU3aiMx_iNFXS3QxCBMYB6E/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 1",
+        "url": "https://docs.google.com/document/d/1Ye69jDyjt5GERqU_ttzGBev1n1Vjp-PhSjcZ4hHxGqI/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 2",
+        "url": "https://docs.google.com/document/d/1eUZn_GqSorPSy-OkvdRCJ16ZS9qIJkz5n7vTtnfqMfk/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 3",
+        "url": "https://docs.google.com/document/d/1td0LNbuPjbMWwhai-eSyD9hbp3ybrx1NRL3jqp9Ptvc/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 4",
+        "url": "https://docs.google.com/document/d/1RcsOo9nGK-mMkvvSM-dhdCVdV1v_O6qL9OSgIUL59jE/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 5",
+        "url": "https://docs.google.com/document/d/1SOVRSdPuENN1bTU4Fjg2ea8EEK3dYQjwonJUUdBW9wU/edit"
+      },
+      {
+        "kind": "S",
+        "title": "Sample Objective Test 6",
+        "url": "https://docs.google.com/document/d/1IrT799TPwvB8urwT8GgFVoXrxsEk2UY3W6MM-jFXTWg/edit"
+      }
+    ]
+  }
+}

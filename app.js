@@ -3,6 +3,7 @@
 const view = document.querySelector("#view");
 const support = "https://support.fbla.org/hc/en-us/articles/4416902542996-Competition-Prep-Sample-Objective-Tests-Role-Plays-Production-Tests-and-Case-Competitions";
 const michigan = "https://www.michiganfbla.org/resources/preparation-resources";
+const canada = "https://fblc.ca/cnlc-resources";
 const divisionNames = { hs: "High School", ms: "Middle School", cl: "Collegiate" };
 const key = "fbla-study-26-27";
 const escape = value => String(value).replace(/[&<>"']/g, ch => ({
@@ -14,6 +15,7 @@ const percent = (a, b) => b ? Math.round(a * 100 / b) : 0;
 
 let events = [];
 let extraSources = {};
+let publishedTests = {};
 let session = null;
 let timer = null;
 let pageVersion = 0;
@@ -66,6 +68,8 @@ function show(html, focus = true) {
 const badge = event => `<span class="badge ${event.code}">${escape(event.division)}</span>`;
 const eventLink = event => `#event/${event.id}`;
 const formatLabel = event => event.format === "Objective Test" ? "Objective test" : "Test component";
+const hasPublishedTests = event => Boolean(event.sample || publishedTests[event.id]);
+const publishedLink = event => `#tests/${event.id}`;
 
 function renderLibrary() {
   const total = events.reduce((sum, event) => sum + event.count, 0);
@@ -175,7 +179,7 @@ function renderEvent(event, bank) {
     </header>
     <section class="panel" aria-labelledby="practice-heading">
       <h2 id="practice-heading">Start practicing</h2>
-      <p class="muted">Drill a topic with instant explanations, or take a timed mock and see answers after submitting.</p>
+      <p class="muted">Drill a topic with instant explanations, or take a timed mock and see answers after submitting. The interactive questions are original practice.</p>
       ${unfinished ? '<p class="notice">An unfinished session for this event is saved here.</p>' : ""}
       <div class="form-row">
         <label><span>Practice topic</span><div class="select-wrap"><select id="topic"><option value="">All topics</option>
@@ -188,6 +192,7 @@ function renderEvent(event, bank) {
         <button class="btn ${unfinished ? "secondary" : ""}" id="practice">Start practice</button>
         <button class="btn secondary" id="mock">Timed mock exam</button>
         ${missedCount ? `<button class="btn ghost" id="missed">Review missed (${missedCount})</button>` : ""}
+        ${hasPublishedTests(event) ? `<a class="btn ghost" href="${publishedLink(event)}">Published tests</a>` : ""}
       </div>
     </section>
     <section class="panel">
@@ -202,7 +207,7 @@ function renderEvent(event, bank) {
       <h2>Official materials</h2>
       <ul class="topic-list">
         <li>${link(event.source, "National FBLA event guidelines and objectives")}</li>
-        ${event.sample ? `<li>${link(event.sample, "Sample questions shared by Michigan FBLA")}</li>` : ""}
+        ${hasPublishedTests(event) ? `<li><a href="${publishedLink(event)}">Published tests and sample questions</a></li>` : ""}
         <li>${link(support, "How members access official sample tests in FBLA CONNECT")}</li>
       </ul>
     </section>
@@ -305,8 +310,9 @@ function renderQuiz(event, bank, focus = true) {
   const done = Object.keys(session.answers).length;
   show(`<div class="narrow">
     <div class="quiz-top">
-      <div><small>${mode}</small><h1>${escape(event.name)}</h1></div>
+      <div><small>${mode} · Original questions</small><h1>${escape(event.name)}</h1></div>
       <div class="actions">${isMock ? '<span class="timer" id="timer" aria-label="Time remaining"></span>' : ""}
+        ${hasPublishedTests(event) ? `<a class="btn ghost" href="${publishedLink(event)}" target="_blank" rel="noopener">Published tests</a>` : ""}
         <a class="btn secondary" href="${eventLink(event)}">Save and exit</a></div>
     </div>
     <progress class="progress-bar" aria-label="Questions answered" max="${questions.length}" value="${done}"></progress>
@@ -493,10 +499,12 @@ function renderSources() {
     </section>
     <section class="panel">
       <h2>Official samples</h2>
-      <p>National FBLA provides sample test questions for members and advisers in FBLA CONNECT. Michigan FBLA also links to sample sets from its preparation page. Some linked documents may require access.</p>
+      <p>National FBLA provides sample test questions for members and advisers in FBLA CONNECT.</p>
+      <p><a class="btn" href="#tests">Browse published tests by event</a></p>
       <ul class="topic-list">
         <li>${link(support, "FBLA instructions for accessing official samples")}</li>
         <li>${link(michigan, "Michigan FBLA preparation resources")}</li>
+        <li>${link(canada, "FBL Canada competition resources")}</li>
         <li>${link("https://www.mbaresearch.org/local-educators/student-organizations/fbla/", "MBA Research study resources for FBLA")}</li>
       </ul>
     </section>
@@ -520,11 +528,73 @@ function renderSources() {
   </div>`);
 }
 
+function renderPublishedTests(event) {
+  if (!event) {
+    const listed = events.filter(hasPublishedTests);
+    show(`<div class="narrow">
+      <a class="back" href="#sources">All study resources</a>
+      <header class="event-head">
+        <h1>Published tests</h1>
+        <p>Open the original documents shared by FBL Canada and Michigan FBLA.</p>
+      </header>
+      <section class="panel">
+        <h2>Find tests by event</h2>
+        <ul class="topic-list">${listed.map(item => {
+          const count = (publishedTests[item.id]?.tests.length ?? 0) + Number(Boolean(item.sample));
+          return `<li><a href="${publishedLink(item)}">${escape(item.name)}</a><span>${count} document${count === 1 ? "" : "s"}</span></li>`;
+        }).join("")}</ul>
+      </section>
+      <section class="panel">
+        <h2>National FBLA samples</h2>
+        <p>Members and advisers can find samples for more events in FBLA CONNECT.</p>
+        <p>${link(support, "How to access national FBLA sample tests")}</p>
+      </section>
+    </div>`);
+    return;
+  }
+
+  const material = publishedTests[event.id];
+  const groups = [
+    ["P", "Past question sets"],
+    ["S", "Sample tests and sets"],
+    ["T", "Topic-specific question sets"],
+    ["Q", "Additional question sets"],
+  ];
+  show(`<div class="narrow">
+    <a class="back" href="#tests">All published tests</a>
+    <header class="event-head">
+      <div class="badge mix">Published tests</div>
+      <h1>${escape(event.name)}</h1>
+      <p>Read the publisher’s original documents. Some files may require sign-in.</p>
+    </header>
+    ${event.sample ? `<section class="panel">
+      <h2>Michigan FBLA</h2>
+      <p>${link(event.sample, "Open Michigan FBLA sample questions")}</p>
+    </section>` : ""}
+    ${material ? `<section class="panel">
+      <h2>FBL Canada</h2>
+      <p>Canadian competition materials may use a different topic mix or cover Canadian rules.</p>
+      ${groups.map(([kind, heading]) => {
+        const tests = material.tests.filter(test => test.kind === kind);
+        if (!tests.length) return "";
+        return `<h3 class="test-group">${heading}</h3>
+          <ul class="topic-list">${tests.map(test => `<li>${link(test.url, test.title)}</li>`).join("")}</ul>`;
+      }).join("")}
+      <p>${link(material.source, "View FBL Canada’s event resources")}</p>
+    </section>` : ""}
+    <section class="panel">
+      <h2>National FBLA</h2>
+      <p>${link(support, "How to access national FBLA sample tests in CONNECT")}</p>
+    </section>
+    <a class="btn secondary" href="${eventLink(event)}">Back to event practice</a>
+  </div>`);
+}
+
 async function route() {
   clearInterval(timer);
   const version = ++pageVersion;
   const [page, id] = (location.hash.slice(1) || "library").split("/");
-  const active = page === "progress" || page === "sources" ? page : "library";
+  const active = page === "progress" ? page : ["sources", "tests"].includes(page) ? "sources" : "library";
   document.querySelectorAll("[data-nav]").forEach(a => {
     if (a.dataset.nav === active) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
@@ -543,14 +613,19 @@ async function route() {
     }
   } else if (page === "progress") renderProgress();
   else if (page === "sources") renderSources();
+  else if (page === "tests") renderPublishedTests(event);
   else renderLibrary();
 }
 
 async function init() {
   try {
-    const catalog = await fetchData("./data/catalog.json");
+    const [catalog, testIndex] = await Promise.all([
+      fetchData("./data/catalog.json"),
+      fetchData("./data/published-tests.json").catch(() => ({})),
+    ]);
     events = catalog.events;
     extraSources = catalog.sources;
+    publishedTests = testIndex;
     session = read("session", null);
     window.addEventListener("hashchange", route);
     await route();
