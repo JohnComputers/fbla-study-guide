@@ -2,7 +2,7 @@
 
 Free 2026–27 objective-test practice for FBLA Middle School, High School, and Collegiate. The site covers 68 standalone objective tests and 16 objective-test components of mixed-format events. Every bank has 150–300 original questions, including definitions, scenarios, and, where applicable, calculation exercises.
 
-The catalog links each event to its current national guidelines and shows the published topic breakdown when one is available. The Published Tests index links directly to documents shared by Michigan FBLA and FBL Canada. Resources also links to national FBLA CONNECT instructions. The interactive banks contain original practice items, and related events share relevant questions.
+The catalog links each event to its current national guidelines and shows the published topic breakdown when one is available. The Published Tests index links to archived national FBLA samples, past tests shared by Washington FBLA and West Leyden FBLA, and samples shared by Michigan FBLA and FBL Canada. Resources also links to national FBLA CONNECT instructions. The interactive banks contain original practice items, and related events share relevant questions.
 
 ## Run locally
 

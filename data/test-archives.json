@@ -1,0 +1,888 @@
+{
+  "cl-parliamentary-procedure": [
+    {
+      "publisher": "National Association of Parliamentarians",
+      "source": "https://www.parliamentarians.org/apply-now",
+      "tests": [
+        {
+          "kind": "T",
+          "title": "Membership exam study guide and practice questions (PDF)",
+          "url": "https://www.parliamentarians.org/wp-content/uploads/2025/04/4-10-2025-Membership-Study-Guide-Standalone.pdf"
+        }
+      ],
+      "note": "Supplemental practice on the current edition of Robert’s Rules of Order."
+    }
+  ],
+  "hs-accounting": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1t0t6XhCpESanxoVmBNEG77oY9TKaJc1N",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Accounting I (Word)",
+          "url": "https://drive.google.com/file/d/12-2RFNaJrzu95nKMDBGYkzAQKjWEBMZh/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "West Leyden FBLA archive",
+      "source": "https://westleydenfbla.weebly.com/events.html",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "Accounting I 2005 (Word)",
+          "url": "https://westleydenfbla.weebly.com/uploads/8/4/2/1/8421771/fbla_accounting_test_2005.doc"
+        }
+      ],
+      "note": "The chapter shared these older test files for student practice."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Accounting I sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=12"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-advanced-accounting": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1oKKOQHnUhYO3vWyClE-0PVoGhANBl_hW",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Accounting II (Word)",
+          "url": "https://drive.google.com/file/d/17yrRNlrIWZMrUokb7JgOjYLsF7q5gwfH/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Accounting Ii sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=20"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-advertising": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1Nd_UX8AWKhZWvei795gaw9T3149BtRs7",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "Advertising, District Test (Word)",
+          "url": "https://drive.google.com/file/d/1Yh9f4d0oH6NFwxnzbmK6g7DGsiCODcHa/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Advertising sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=28"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-agribusiness": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1-2FbunssRigh0kFfWwwOYPjXnvcJZSM1",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Agribusiness (Word)",
+          "url": "https://drive.google.com/file/d/111ymKjA3dfylJzcexJx3TSDsV7ZQUKdi/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Agribusiness sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=35"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-banking-financial-systems": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/15onSMEw7OTsGyksLziYM6qUuOw8Ltoml",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Banking & Financial Systems (Word)",
+          "url": "https://drive.google.com/file/d/1H70S1t3Y3YtPm3RrN4QSU9VRwIvJrbjs/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Banking & Financial Systems sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=43"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-business-communication": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1MNfCzixFkmRkOLTF9VX45af31-JHzaG1",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Business Communication (Word)",
+          "url": "https://drive.google.com/file/d/1pC0cYb_ObThw69GCvPI1yX3iKaJHFDEm/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "West Leyden FBLA archive",
+      "source": "https://westleydenfbla.weebly.com/events.html",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "Business Communications 2006 (Word)",
+          "url": "https://westleydenfbla.weebly.com/uploads/8/4/2/1/8421771/fbla_business_communication_2006.doc"
+        }
+      ],
+      "note": "The chapter shared these older test files for student practice."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Business Communication sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=60"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-business-law": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1PmBtL6-6Y4y8HlNdUPlaGVHs4Ty5E_c1",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Business Law (Word)",
+          "url": "https://drive.google.com/file/d/1gPlCfU-L6zB5ydB1wuf2dYUTHUG9uazu/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Business Law sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=69"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-computer-problem-solving": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1JZoGQ0jsZgR81_xFkh-qxrWel8qTIx2U",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Computer Problem Solving (Word)",
+          "url": "https://drive.google.com/file/d/1cdPoxu86ZDzGMtBflSLIofOcJIZxZRDU/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Computer Problem Solving sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=96"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-cybersecurity": [
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Cyber Security sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=103"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-economics": [
+    {
+      "publisher": "West Leyden FBLA archive",
+      "source": "https://westleydenfbla.weebly.com/events.html",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "Economics 2006",
+          "url": "https://westleydenfbla.weebly.com/uploads/8/4/2/1/8421771/economics.pdf"
+        }
+      ],
+      "note": "The chapter shared these older test files for student practice."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Economics sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=125"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-entrepreneurship": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1Fbpc4s7UO4GleYONeHEDEc547QVMl6zm",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Entrepreneurship (Word)",
+          "url": "https://drive.google.com/file/d/1TtbwLx8M5nmGqVetUKRXJscYScCDjoLX/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Entrepreneurship sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=134"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-future-business-leader": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1ahxizEF958twO61sIxYLUZJ14G7iMrpR",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Future Business Leader (Word)",
+          "url": "https://drive.google.com/file/d/1Dbtey-hx1WsjadXu8IHep3LdRfIPYfXt/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Future Business Leader sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=143"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-healthcare-administration": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1uQteTQlcNiBObUHdemnF8FV2FsuwvFOt",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Healthcare Administration (Word)",
+          "url": "https://drive.google.com/file/d/127PchoXku2jkY8oxJvoUUEEEXO7MhdSv/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Health Care Administration sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=160"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-hospitality-event-management": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1dHWf7_kR91H2bmWFfzYt4w2p08KOQ5bX",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Hospitality Management (Word)",
+          "url": "https://drive.google.com/file/d/12iz3MywCCkbXFIjUpFUrp1Dr9nsBU--0/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Hospitality Management sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=175"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-insurance-risk-management": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/14e3tz_U0NNQ85o1R9lJ812DwkOSP-kV1",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Insurance & Management (Word)",
+          "url": "https://drive.google.com/file/d/17yQ6fc9F5TJZ6d6C1lIQ0RGibuUIwIfG/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Insurance & Risk Management sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=184"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-international-business": [
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Global Business sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=150"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-introduction-to-business-communication": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/14MdXuaRMf-kxb3nWl5GuaDPTqkLfBn2X",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Intro to Business Communication (Word)",
+          "url": "https://drive.google.com/file/d/1YsL1tRyC3dY6_CCRDl9GNr5T4q2jQZnn/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Introduction To Business Communication sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=198"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-introduction-to-business-concepts": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1ZMfGznC403Q7UW3pByVwAyNyGM-OeSWZ",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Intro to Business (Word)",
+          "url": "https://drive.google.com/file/d/1zdfEYAC2TIf-eMAzdyac0L8-F5bIVXAy/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "West Leyden FBLA archive",
+      "source": "https://westleydenfbla.weebly.com/events.html",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "Intro to Business 2005 (Word)",
+          "url": "https://westleydenfbla.weebly.com/uploads/8/4/2/1/8421771/fbla_intro_to_business_test_2005.doc"
+        }
+      ],
+      "note": "The chapter shared these older test files for student practice."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Introduction To Business sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=191"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-introduction-to-business-procedures": [
+    {
+      "publisher": "West Leyden FBLA archive",
+      "source": "https://westleydenfbla.weebly.com/events.html",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "Business Procedures 2007 (Word)",
+          "url": "https://westleydenfbla.weebly.com/uploads/8/4/2/1/8421771/fbla_business_procedures_2007.doc"
+        }
+      ],
+      "note": "The chapter shared these older test files for student practice."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Introduction To Business Procedures sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=207"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-introduction-to-fbla": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1PhdkJ3phWymLyV4_lMY8ys4Z2Cyk6Qm1",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC FBLA Principles & Procedures (Word)",
+          "url": "https://drive.google.com/file/d/1MmN720PdiP7e5uU3ZouvkcaO55i1VOUK/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Introduction To FBLA sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=214"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-introduction-to-information-technology": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1PFOvQAGLIih33nzelSiTWh5vFLwaDCrR",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Intro to Information Technology (Word)",
+          "url": "https://drive.google.com/file/d/1dLRWSWWUvXAYxmET_VgDVE2Xb8m0IebM/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "West Leyden FBLA archive",
+      "source": "https://westleydenfbla.weebly.com/events.html",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "Technology Concepts 2006",
+          "url": "https://westleydenfbla.weebly.com/uploads/8/4/2/1/8421771/tech_concepts_2006.pdf"
+        }
+      ],
+      "note": "The chapter shared these older test files for student practice."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Introduction To Information Technology sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=228"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-introduction-to-parliamentary-procedure": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1aOJ03dduwQV_MF1wbQK0kowZTv1ZRFnK",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Intro to Parliamentary Procedure (Word)",
+          "url": "https://drive.google.com/file/d/1M1kdpKlsmRPtLOpzJL4dDfiAn4PFNOn4/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Introduction To Parliamentary Procedure sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=235"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    },
+    {
+      "publisher": "National Association of Parliamentarians",
+      "source": "https://www.parliamentarians.org/apply-now",
+      "tests": [
+        {
+          "kind": "T",
+          "title": "Membership exam study guide and practice questions (PDF)",
+          "url": "https://www.parliamentarians.org/wp-content/uploads/2025/04/4-10-2025-Membership-Study-Guide-Standalone.pdf"
+        }
+      ],
+      "note": "Supplemental practice on the current edition of Robert’s Rules of Order."
+    }
+  ],
+  "hs-journalism": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1tWRIaFEiXh0GZ8kgWdUAElOXUSQY3qfH",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "Journalism, District Test (Word)",
+          "url": "https://drive.google.com/file/d/14qQXpGnJzfiEtZafwvKdMFo_HXnhVvE8/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Journalism sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=244"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-management-information-systems": [
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Management Information Systems sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=263"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-marketing": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1nLaeFTwxURcX7hoSth_352czsbBq7YGW",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Marketing (Word)",
+          "url": "https://drive.google.com/file/d/1_XR_RdEbFPO9i6FSXA0uQXHUF4uz4GFK/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Marketing sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=273"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-network-design": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/10Y6twrj7qe_S3phXvGrdZCTeBPE5SWVR",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Network Design (Word)",
+          "url": "https://drive.google.com/file/d/13QQ2Bm4HrX6oU5YgLfymI8bIh99N-jkL/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Network Design sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=282"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-networking-infrastructures": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1UPT7dR7d7Q15Sc1gbxF34gBkfUK6lUPg",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Networking Concepts (Word)",
+          "url": "https://drive.google.com/file/d/17thQTO6c0WPaB2obVvMvWEYwX6ToaOV2/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Networking Concepts sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=290"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-organizational-leadership": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1s_mGCG1QStgaUVyQkF4TNrA8dYf3T7nh",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "Organizational Leadership, District Test (Word)",
+          "url": "https://drive.google.com/file/d/1jJdffH6LJ7PvS8fxvS3XURwzYsx5QhKi/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Organizational Leadership sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=297"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-parliamentary-procedure": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1RCKhh2s_CShk1SvAnQMrWkSWPTSSuXQn",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "Parliamentary Procedure - 2016 SLC (Word)",
+          "url": "https://drive.google.com/file/d/13ERYhcioIW6YmyQuzS_UB84A8nvXYClG/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Parliamentary Procedure sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=304"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    },
+    {
+      "publisher": "National Association of Parliamentarians",
+      "source": "https://www.parliamentarians.org/apply-now",
+      "tests": [
+        {
+          "kind": "T",
+          "title": "Membership exam study guide and practice questions (PDF)",
+          "url": "https://www.parliamentarians.org/wp-content/uploads/2025/04/4-10-2025-Membership-Study-Guide-Standalone.pdf"
+        }
+      ],
+      "note": "Supplemental practice on the current edition of Robert’s Rules of Order."
+    }
+  ],
+  "hs-personal-finance": [
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Personal Finance sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=313"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-securities-investments": [
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Securities & Investments sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=324"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-sports-entertainment-management": [
+    {
+      "publisher": "Washington FBLA archive",
+      "source": "https://drive.google.com/drive/folders/1DYuUNPbq42nKshIjPutq9d2XjfASvIrI",
+      "tests": [
+        {
+          "kind": "P",
+          "title": "2016 SLC Sports & Entertainment Management (Word)",
+          "url": "https://drive.google.com/file/d/1Apv6ompc9BxqJ0-U2he5pYZrOX21b31Z/view"
+        }
+      ],
+      "note": "Event names, rules, and test topics may have changed since these tests were given."
+    },
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Sports & Entertainment sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=332"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "hs-technology-support-services": [
+    {
+      "publisher": "National FBLA study guide · 2017–20",
+      "source": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf",
+      "tests": [
+        {
+          "kind": "S",
+          "title": "Help Desk sample questions (PDF)",
+          "url": "https://loguewheeler.weebly.com/uploads/3/0/9/2/30926795/competitive_events_study_guide.pdf#page=167"
+        }
+      ],
+      "note": "Original sample questions from the archived guide. Use the current event guidelines for this season’s rules."
+    }
+  ],
+  "ms-exploring-parliamentary-procedure": [
+    {
+      "publisher": "National Association of Parliamentarians",
+      "source": "https://www.parliamentarians.org/apply-now",
+      "tests": [
+        {
+          "kind": "T",
+          "title": "Membership exam study guide and practice questions (PDF)",
+          "url": "https://www.parliamentarians.org/wp-content/uploads/2025/04/4-10-2025-Membership-Study-Guide-Standalone.pdf"
+        }
+      ],
+      "note": "Supplemental practice on the current edition of Robert’s Rules of Order."
+    }
+  ]
+}

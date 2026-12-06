@@ -16,6 +16,7 @@ const percent = (a, b) => b ? Math.round(a * 100 / b) : 0;
 let events = [];
 let extraSources = {};
 let publishedTests = {};
+let archivedTests = {};
 let session = null;
 let timer = null;
 let pageVersion = 0;
@@ -68,7 +69,7 @@ function show(html, focus = true) {
 const badge = event => `<span class="badge ${event.code}">${escape(event.division)}</span>`;
 const eventLink = event => `#event/${event.id}`;
 const formatLabel = event => event.format === "Objective Test" ? "Objective test" : "Test component";
-const hasPublishedTests = event => Boolean(event.sample || publishedTests[event.id]);
+const hasPublishedTests = event => Boolean(event.sample || publishedTests[event.id] || archivedTests[event.id]);
 const publishedLink = event => `#tests/${event.id}`;
 
 function renderLibrary() {
@@ -535,14 +536,18 @@ function renderPublishedTests(event) {
       <a class="back" href="#sources">All study resources</a>
       <header class="event-head">
         <h1>Published tests</h1>
-        <p>Open the original documents shared by FBL Canada and Michigan FBLA.</p>
+        <p>Browse past exams, archived national samples, and publisher-hosted practice sets.</p>
       </header>
       <section class="panel">
         <h2>Find tests by event</h2>
-        <ul class="topic-list">${listed.map(item => {
-          const count = (publishedTests[item.id]?.tests.length ?? 0) + Number(Boolean(item.sample));
-          return `<li><a href="${publishedLink(item)}">${escape(item.name)}</a><span>${count} document${count === 1 ? "" : "s"}</span></li>`;
-        }).join("")}</ul>
+        <div class="filter-bar">
+          <label class="search"><span class="visually-hidden">Search published test events</span>
+            <input type="search" id="test-search" placeholder="Search events or divisions" autocomplete="off">
+          </label>
+          <label><input type="checkbox" id="past-only"> Only events with past tests</label>
+        </div>
+        <p class="muted" id="test-count" role="status"></p>
+        <ul class="topic-list" id="test-events"></ul>
       </section>
       <section class="panel">
         <h2>National FBLA samples</h2>
@@ -550,12 +555,31 @@ function renderPublishedTests(event) {
         <p>${link(support, "How to access national FBLA sample tests")}</p>
       </section>
     </div>`);
+    const field = document.querySelector("#test-search");
+    const past = document.querySelector("#past-only");
+    function updateList() {
+      const query = field.value.trim().toLowerCase();
+      const rows = listed.flatMap(item => {
+        if (!`${item.name} ${item.division}`.toLowerCase().includes(query)) return [];
+        const links = publishedGroups(item).flatMap(group => group.tests);
+        const count = past.checked ? links.filter(test => test.kind === "P").length : links.length;
+        if (!count) return [];
+        const unit = past.checked ? "past set" : "document";
+        return `<li><a href="${publishedLink(item)}">${escape(item.name)} · ${escape(item.division)}</a>
+          <span>${count} ${unit}${count === 1 ? "" : "s"}</span></li>`;
+      });
+      document.querySelector("#test-count").textContent = rows.length
+        ? `${rows.length} event${rows.length === 1 ? "" : "s"}` : "No matching events.";
+      document.querySelector("#test-events").innerHTML = rows.join("");
+    }
+    field.oninput = updateList;
+    past.onchange = updateList;
+    updateList();
     return;
   }
 
-  const material = publishedTests[event.id];
   const groups = [
-    ["P", "Past question sets"],
+    ["P", "Past tests and question sets"],
     ["S", "Sample tests and sets"],
     ["T", "Topic-specific question sets"],
     ["Q", "Additional question sets"],
@@ -567,27 +591,37 @@ function renderPublishedTests(event) {
       <h1>${escape(event.name)}</h1>
       <p>Read the publisher’s original documents. Some files may require sign-in.</p>
     </header>
-    ${event.sample ? `<section class="panel">
-      <h2>Michigan FBLA</h2>
-      <p>${link(event.sample, "Open Michigan FBLA sample questions")}</p>
-    </section>` : ""}
-    ${material ? `<section class="panel">
-      <h2>FBL Canada</h2>
-      <p>Canadian competition materials may use a different topic mix or cover Canadian rules.</p>
+    ${publishedGroups(event).map(material => `<section class="panel">
+      <h2>${escape(material.publisher)}</h2>
+      ${material.note ? `<p>${escape(material.note)}</p>` : ""}
       ${groups.map(([kind, heading]) => {
         const tests = material.tests.filter(test => test.kind === kind);
         if (!tests.length) return "";
         return `<h3 class="test-group">${heading}</h3>
           <ul class="topic-list">${tests.map(test => `<li>${link(test.url, test.title)}</li>`).join("")}</ul>`;
       }).join("")}
-      <p>${link(material.source, "View FBL Canada’s event resources")}</p>
-    </section>` : ""}
+      <p>${link(material.source, `View source · ${material.publisher}`)}</p>
+    </section>`).join("")}
     <section class="panel">
       <h2>National FBLA</h2>
       <p>${link(support, "How to access national FBLA sample tests in CONNECT")}</p>
     </section>
     <a class="btn secondary" href="${eventLink(event)}">Back to event practice</a>
   </div>`);
+}
+
+function publishedGroups(event) {
+  const groups = [...(archivedTests[event.id] ?? [])];
+  const canadian = publishedTests[event.id];
+  if (canadian) groups.push({
+    ...canadian, publisher: "FBL Canada",
+    note: "Canadian competition materials may cover different rules or topics.",
+  });
+  if (event.sample) groups.push({
+    publisher: "Michigan FBLA", source: michigan,
+    tests: [{ kind: "S", title: "Open Michigan FBLA sample questions", url: event.sample }],
+  });
+  return groups;
 }
 
 async function route() {
@@ -619,13 +653,15 @@ async function route() {
 
 async function init() {
   try {
-    const [catalog, testIndex] = await Promise.all([
+    const [catalog, testIndex, archiveIndex] = await Promise.all([
       fetchData("./data/catalog.json"),
       fetchData("./data/published-tests.json").catch(() => ({})),
+      fetchData("./data/test-archives.json").catch(() => ({})),
     ]);
     events = catalog.events;
     extraSources = catalog.sources;
     publishedTests = testIndex;
+    archivedTests = archiveIndex;
     session = read("session", null);
     window.addEventListener("hashchange", route);
     await route();
